@@ -1,4 +1,4 @@
-Web Browser extension to fix display of Japanese language in English characters.
+Web Browser extension to correct the display of Japanese language in English characters.
 
 ***TLDR: Japanese never uses accent marks &amp; neither should English translations.***
 
